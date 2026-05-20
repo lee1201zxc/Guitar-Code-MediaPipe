@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Local environment files
+.env
+.env.*
+
+# Runtime outputs
+captures/
+data/images/
+
+# Trained model artifacts
+models/*
+!models/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
