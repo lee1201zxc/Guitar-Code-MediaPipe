@@ -17,13 +17,8 @@ env/
 .env
 .env.*
 
-# Runtime outputs
+# Optional runtime screenshots
 captures/
-data/images/
-
-# Trained model artifacts
-models/*
-!models/.gitkeep
 
 # OS files
 .DS_Store

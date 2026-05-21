@@ -82,17 +82,3 @@ python predict_realtime.py
 ```
 
 실시간 예측 화면에서 `ESC`를 누르면 종료됩니다.
-
-## GitHub 업로드 예시
-
-```powershell
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/USER/REPOSITORY.git
-git push -u origin main
-```
-
-`USER/REPOSITORY`는 본인의 GitHub 계정과 저장소 이름으로 바꿔서 사용하세요.
-
